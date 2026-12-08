@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-data-processing — persistent task store CLI.
 //!
 //! Commands:

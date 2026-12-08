@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-data-processing: data processing model.
 //!
 //! Real implementation: jobs, tasks, dependencies, and validation.
