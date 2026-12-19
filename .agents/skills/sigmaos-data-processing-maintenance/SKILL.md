@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-processing-maintenance
-description: Maintain SigmaOS-data-processing (system): Data processing engine with jobs, tasks, dependencies, and validation
+description: "Maintain SigmaOS-data-processing (system): Data processing engine with jobs, tasks, dependencies, and validation"
 ---
 
 # SigmaOS-data-processing Maintenance & Parity Skill
