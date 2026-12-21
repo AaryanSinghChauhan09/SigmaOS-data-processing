@@ -4,7 +4,7 @@ Data processing engine with jobs, tasks, dependencies, and validation
 
 ## Overview
 
-`SigmaOS-data-processing` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-data-processing` — Data processing engine with jobs, tasks, dependencies, and validation. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
