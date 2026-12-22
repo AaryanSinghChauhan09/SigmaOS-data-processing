@@ -4,7 +4,7 @@ Data processing engine with jobs, tasks, dependencies, and validation
 
 ## Component contract
 
-- **Provides:** data-processing, task-scheduler
+- **Provides:** `data-processing`, `task-scheduler`
 - **Maturity:** Implemented
 - **Language:** rust
 
