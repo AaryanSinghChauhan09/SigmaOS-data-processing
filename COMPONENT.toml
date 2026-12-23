@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Data processing engine with jobs, tasks, dependencies, and validation"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
