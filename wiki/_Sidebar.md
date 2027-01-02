@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [data-processing_Wiki](data-processing_Wiki.md) — SigmaOS-data-processing Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-data-processing — Development Plan
 
 ## Fleet
 
